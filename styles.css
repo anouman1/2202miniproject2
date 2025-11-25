@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+header {
+    background: #3b7dd8;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+#loader, #filters {
+    background: white;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #ccc;
+}
+
+#errorMessage {
+    color: red;
+    font-weight: bold;
+}
+
+#layout {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    padding: 1rem 2rem;
+    gap: 1rem;
+}
+
+#courseList {
+    background: white;
+    border: 1px solid #ccc;
+    height: 80vh;
+    overflow-y: auto;
+}
+
+.course-item {
+    padding: 0.8rem;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+.course-item:hover {
+    background: #e6f0ff;
+}
+
+.course-item.active {
+    background: #3b7dd8;
+    color: white;
+}
+
+#courseDetails {
+    background: white;
+    border: 1px solid #ccc;
+    padding: 1.5rem;
+    height: 80vh;
+    overflow-y: auto;
+}
+
+.placeholder {
+    color: #666;
+}
